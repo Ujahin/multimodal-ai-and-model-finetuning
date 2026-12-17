@@ -3,7 +3,9 @@ People flow detection using object tracking and heatmap visualization
 
 ## Project Overview
 
-This project detects and tracks people in a video using a pretrained YOLO model. It counts people moving across two horizontal lines and generates a heatmap to visualize pedestrian movement patterns.
+This project detects and tracks people in a video using a pretrained YOLO model. It counts people moving across two horizontal lines and generates a heatmap to visualize pedestrian movement patterns.  
+
+[[Open In Colab](https://colab.research.google.com/drive/1fNLx7wAsKMxBIvi4zKKsi2oJt9e1WLuM?usp=sharing)]
 
 ## 1. Detection Method
 
